@@ -1,6 +1,6 @@
 # Privacy Protection AI Platform
 
-![Privacy Protection AI Banner](/Users/ishu/Desktop/privacy-protection-ai/assets/banner.svg)
+![Privacy Protection AI Banner](assets/banner.svg)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green)
