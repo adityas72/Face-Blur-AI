@@ -1,6 +1,6 @@
 # Project Highlights
 
-![Privacy Protection AI Banner](/Users/ishu/Desktop/privacy-protection-ai/assets/banner.svg)
+![Privacy Protection AI Banner](assets/banner.svg)
 
 ## What this project demonstrates
 
