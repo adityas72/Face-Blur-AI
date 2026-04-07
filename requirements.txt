@@ -1,0 +1,10 @@
+opencv-python
+streamlit
+numpy
+face-recognition
+deep-sort-realtime
+ultralytics
+fastapi
+uvicorn
+python-multipart
+pytest

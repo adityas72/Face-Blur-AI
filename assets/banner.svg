@@ -1,0 +1,94 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="1180" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081522"/>
+      <stop offset="0.52" stop-color="#0E2A47"/>
+      <stop offset="1" stop-color="#0C6A73"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="168" y1="170" x2="562" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="glow" x="-120" y="-120" width="1520" height="920" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" rx="32" fill="url(#bg)"/>
+
+  <g opacity="0.22" filter="url(#glow)">
+    <circle cx="1050" cy="130" r="120" fill="#2DD4BF"/>
+    <circle cx="1110" cy="500" r="140" fill="#38BDF8"/>
+    <circle cx="220" cy="520" r="120" fill="#22C55E"/>
+  </g>
+
+  <rect x="64" y="64" width="1152" height="512" rx="30" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+
+  <g opacity="0.12">
+    <path d="M96 176H1184" stroke="white" stroke-width="1.5" stroke-dasharray="10 12"/>
+    <path d="M96 496H1184" stroke="white" stroke-width="1.5" stroke-dasharray="10 12"/>
+    <path d="M742 104V536" stroke="white" stroke-width="1.5" stroke-dasharray="10 12"/>
+  </g>
+
+  <g>
+    <rect x="112" y="112" width="286" height="48" rx="24" fill="rgba(15,33,54,0.92)" stroke="rgba(120,174,214,0.22)"/>
+    <text x="142" y="142" fill="#D9FFF8" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Privacy Protection AI</text>
+  </g>
+
+  <g>
+    <text x="112" y="236" fill="white" font-family="Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-1.4">
+      Real-Time Face
+    </text>
+    <text x="112" y="312" fill="white" font-family="Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-1.4">
+      Privacy Platform
+    </text>
+    <text x="112" y="380" fill="#D8E7F7" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="500">
+      Computer vision system for detection, tracking,
+    </text>
+    <text x="112" y="418" fill="#D8E7F7" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="500">
+      anonymization, observability, APIs, and CI
+    </text>
+    <text x="112" y="456" fill="#D8E7F7" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="500">
+      with benchmark reporting for performance tracking
+    </text>
+  </g>
+
+  <g>
+    <rect x="112" y="468" width="214" height="60" rx="18" fill="rgba(18,40,64,0.88)" stroke="rgba(120,174,214,0.24)"/>
+    <text x="148" y="508" fill="#F4FAFF" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">
+      FastAPI + CV
+    </text>
+  </g>
+
+  <g>
+    <rect x="816" y="144" width="318" height="300" rx="28" fill="rgba(6,18,30,0.56)" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+    <rect x="842" y="170" width="266" height="30" rx="12" fill="rgba(255,255,255,0.08)"/>
+    <circle cx="864" cy="185" r="5.5" fill="#FB7185"/>
+    <circle cx="884" cy="185" r="5.5" fill="#FBBF24"/>
+    <circle cx="904" cy="185" r="5.5" fill="#34D399"/>
+
+    <rect x="848" y="224" width="254" height="146" rx="24" fill="#08131F" stroke="rgba(56,189,248,0.7)" stroke-width="2"/>
+    <rect x="874" y="246" width="84" height="104" rx="16" fill="#14283B"/>
+    <circle cx="916" cy="285" r="24" fill="#FDBA74"/>
+    <rect x="970" y="246" width="104" height="104" rx="18" fill="rgba(45,212,191,0.12)" stroke="rgba(45,212,191,0.65)" stroke-dasharray="8 8"/>
+    <text x="986" y="305" fill="#D8FFF7" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="800">
+      Blur
+    </text>
+
+    <rect x="848" y="390" width="118" height="38" rx="12" fill="rgba(255,255,255,0.08)"/>
+    <text x="873" y="415" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+      Tracking
+    </text>
+    <rect x="982" y="390" width="120" height="38" rx="12" fill="rgba(255,255,255,0.08)"/>
+    <text x="1010" y="415" fill="#F8FAFC" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+      Metrics
+    </text>
+  </g>
+
+  <g>
+    <rect x="826" y="94" width="258" height="42" rx="14" fill="rgba(22,55,78,0.9)" stroke="rgba(120,174,214,0.2)"/>
+    <text x="852" y="121" fill="#EAF7FF" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+      Industry-level CV project
+    </text>
+  </g>
+</svg>
